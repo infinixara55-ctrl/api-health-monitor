@@ -1,0 +1,7 @@
+{
+  "endpoints": [
+    {"name": "Example API", "url": "https://httpbin.org/get", "method": "GET", "timeout": 5},
+    {"name": "JSON Placeholder", "url": "https://jsonplaceholder.typicode.com/posts/1", "expected_status": 200},
+    {"name": "Health Check", "url": "https://httpbin.org/status/200", "method": "GET"}
+  ]
+}
